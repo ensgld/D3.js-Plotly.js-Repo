@@ -1,0 +1,41 @@
+#heatmap1{
+  width: 600px;
+  height: 150px;
+  background-color: #f7f7f7;
+  margin: 25px auto;
+  
+ 
+}
+#heatmap2{
+  width: 600px;
+  height: 150px;
+  background-color: #f7f7f7;
+  margin: 25px auto;
+  
+ 
+}
+#heatmap3{
+  width: 600px;
+  height: 150px;
+  background-color: #f7f7f7;
+  margin: 25px auto;
+  
+ 
+}
+#heatmap4{
+  width: 600px;
+  height: 150px;
+  background-color: #f7f7f7;
+  margin: 25px auto;
+  
+ 
+}
+h1{
+  text-align: center;
+}
+h1:not(:first-child){
+  margin-top: 50px;
+}
+
+
+

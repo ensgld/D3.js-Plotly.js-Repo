@@ -1,0 +1,19 @@
+year,country,continent,income,lifeExp,population
+2000,Türkiye,Asya,8,72,65000000
+2000,Almanya,Avrupa,40,79,82000000
+2000,Japonya,Asya,35,82,126000000
+2000,ABD,Kuzey Amerika,50,76,282000000
+2000,Brezilya,Güney Amerika,10,70,174000000
+2000,Hindistan,Asya,4,64,1050000000
+2010,Türkiye,Asya,10,75,74000000
+2010,Almanya,Avrupa,45,80,81000000
+2010,Japonya,Asya,40,83,128000000
+2010,ABD,Kuzey Amerika,60,78,309000000
+2010,Brezilya,Güney Amerika,12,73,196000000
+2010,Hindistan,Asya,6,67,1230000000
+2020,Türkiye,Asya,12,78,85000000
+2020,Almanya,Avrupa,50,81,83000000
+2020,Japonya,Asya,45,84,126000000
+2020,ABD,Kuzey Amerika,65,79,331000000
+2020,Brezilya,Güney Amerika,15,75,213000000
+2020,Hindistan,Asya,7,69,1390000000

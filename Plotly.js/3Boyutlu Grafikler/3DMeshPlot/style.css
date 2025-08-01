@@ -1,0 +1,10 @@
+body { 
+font-family: Arial,sans-serif; 
+text-align:center;
+margin: 40px; 
+}
+
+#mesh3d {
+width: 90%;
+height: 600px; 
+margin: auto; }

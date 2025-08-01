@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D3.js</title>
+</head>
+<body>
+    
+<!-- Şimdi SVG oluşturmanın iki yolu vardır.
+    Birincisi: Ayrı bi SVG dosyası oluşturarak 
+    İkincisi ise doğrudan bir Html dosyası içinde svg etiketi kullanarak
+    
+    width ve height: Şeklin boyutlarını belirler
+    fill: İç rengini belirler
+    stroke:Kenar rengini belirler(çerçeve)
+    stroke-width:Kenar kalınlığını belirtir örnek 10px gibi
+
+ 
+    
+    
+  
+    -->
+    
+    <svg width="500" height="500">
+        <rect x="25" y="25" width="100" height="100" fill="#F44337" stroke="#8BC34A" stroke-width="10"></rect>
+        <!-- x ve y'de mesela buradaki rect'in svg alanının içindeki sol köşesinin koordinatını ayarlar svg koordinat olarak şey yapıyor ve mesela burada 0'dan 500'e rect'i 25'e alınca sağa 25 ve aşağı 25'e gelir 
+          Taşma (Overflow) Sorunu:
+
+        Kenarlık (stroke) SVG alanının dışına taşıyorsa, kenarların bir kısmı görünmeyebilir.
+
+        Bunu düzeltmek için 2 yol var:
+
+             overflow: visible; (SVG elementine CSS olarak eklenir)
+
+            Ya da şekli biraz içeri kaydır (x="25", y="25" gibi)
+     
+        
+        
+        -->
+    
+        <!-- r: yarıçap cx:merkez noktasının X konumu cy:merkez noktasının Y konumu fill:dairenin iç rengi (Kenarlık istersen stroke ve stroke-width kullanabilirsin, dikdörtgendeki gibi.) -->
+        <circle r="100" cx="250" cy="150" fill="#9C27B0"></circle>
+        
+<!-- 
+        x1,y1:Başlangıç Noktası x2,y2:Bitiş Noktası stroke: Çizgi rengi stroke-width: Çizgi kalınlığı.
+        fill: Kullanılmaz. Çizgilerde sadece stroke çalışır. -->
+        <line x1="50" y1="50" x2="200" y2="200" stroke="blue" stroke-width="10"></line>
+
+
+
+        <!-- Katmanlama (Layering)
+
+        SVG şekilleri çizildikleri sıraya göre katmanlanır:
+
+             İlk çizilen en arkada olur.
+
+            Son çizilen en önde görünür.
+
+            Yani <rect> → <circle> → <line> sıralaması, görüntüde en arkadan en öne doğru sıralanır.
+
+            Bunu değiştirmek istersen, HTML içindeki sıralarını manuel değiştirmen gerekir.
+            CSS’deki z-index SVG'de çalışmaz! -->
+
+
+
+
+            <!-- Şimdi ise SVG'nin en gelişmiş ve güçlü şeklini öğreneceğiz SVG Path nedir? İstediğin her şekli çizebileceğimiz bir şeydir 
+             Dikdörtgen,Daire,Çokgenler,Eğri Çizgiler
+             Sınırsız sayıda kenar oluşturabiliriz.
+             Ancak öğrenmesi zordur çünkü komutlar ve koordinatlar kullanılır Ama biz bu konuda D3.js kütüphanesini kullanacağız D3 bizim için bu zor işleri yapıcak bizim sadece bilmemiz gereken Path'in ne işe yaradığı ve komut mantığı -->
+             
+             <!-- path: yeni bir yol (şekil) oluşturur 
+              fill="none" İçini boş bırakır
+                stroke="#000" Çizgi rengi siyah
+                stroke-width="10" Çizgi kalınlığı 10px
+                d:Çizimi yapan asıl komut(data attribute)
+                
+                d Özelliği ve Komutlar: d özelliği şekli tanımlayan komutlar ve koordinatlardan oluşur.
+                    M(Move): Kalemi belirlenen koordinata taşır.Çizim yapmaz 
+                    Örnek:M100,100-> Kalemi(100,100) konumuna taşır.
+                    L(Line):Kalemin bulunduğu yerden belirtilen koordinata çizgi çizer
+                    Örnek:L300,150 -> (100,100)'den (300,150)'ye çizgi çizer.
+              -->
+             <path d="M100,100 L300,150" fill="none" stroke="#000" stroke-width="10"></path>
+    </svg>
+
+
+    <p>Birinci</p>
+    <p>İkinci</p>
+    <p>Üçüncü</p>
+
+    
+
+
+    
+        <ul>
+            <li>Hello</li>
+            <li>Hello</li>
+            <li>Hello</li>
+            <li>Hello</li>
+            <li>Hello</li>
+        </ul>
+
+    <script src="https://d3js.org/d3.v6.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
