@@ -2,10 +2,11 @@ body
 { 
 font-family: Arial, sans-serif;
 text-align: center;
- margin: 20px; 
+ margin: 0;
+ padding: 0; 
 }
 #kuyu3d { 
-width: 95%; 
-height: 1000px;
- margin: auto; 
+width: 50%; 
+height: 300px;
+margin: auto; 
 }
